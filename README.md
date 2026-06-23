@@ -33,3 +33,4 @@ CREATE TABLE redirects (
   permanent BOOLEAN NOT NULL
 );
 ```
+<!-- Varewans test -->
